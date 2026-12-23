@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ak-n-g)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/workforakng)
 [![X](https://img.shields.io/badge/X%2FTwitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Ak_N_G)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://ak-n-g.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://workforakng.github.io)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:workforakng@gmail.com)
 
 </div>
@@ -24,7 +24,7 @@
 <summary>📋 Copy About Me</summary>
 
 ```text
-Name: Akshar Nath Gorain
+Name: Akshar Nath Gorain (also known as Akshar Gorain)
 Role: Systems Engineer & AI Researcher
 Education: B.Tech CSE, 3rd Year @ Techno India University
 Location: Kolkata, India 🇮🇳
@@ -219,7 +219,7 @@ Currently focused on:
 - 🛰️ **IEEE SPACE 2026 Presenter & Co-Author** — 3rd Space, Aerospace & Defence Conference (Bangalore) · Progressive Knowledge Distillation for Military Vehicles on Edge Devices
 - 🥉 **HexaFalls 2 (3rd Prize, $200 USD)** — Accio Relevance Hackathon · JIS University · Team Traction
 - 🥉 **Made in JIS, Celeb Edition 2026 (3rd Prize)** — Team CURAA, Kolkata (Aug 2026)
-- 📰 **Techdarshi Magazine Article (Sept 2026)** — Co-authored ``Edge-AI Chip: AI Without the Cloud'' · techdarshi.in/magazines/7
+- 📰 **Tech Darshi Magazine Articles (2026)** — Co-authored with Dr. Kalpita Dutta: "Edge-AI Chip: AI Without the Cloud" (Sept 2026) · "AI in Cancer Detection" (Oct 2026, Issue 8, p. 19) · "AI in Wildlife Conservation and Species Tracking" (Nov 2026, Issue 9, p. 21)
 - 🏅 **Top 5 Best Poster — IndiSetu 2026** · AI in Healthcare Summit, Kolkata · SLIC Superpixel Swin-UNet Liver Tumor Segmentation
 - 🔬 **AI Researcher** — Innovating core pipelines for low-compute deployment (Knowledge Distillation & INT8 Quantization)
 - ☁️ **AWS Academy Graduate** — Data Engineering Certified
